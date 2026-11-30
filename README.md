@@ -121,7 +121,7 @@ Three modes: passengers only, passengers + belly cargo, cargo only. `web/index.h
 
 Break-even load factor = (fixed cost − cargo revenue) ÷ (seats × (fare − cost per passenger)).
 
-**⚠ Default rates in `python/cost_model.py` and `data/aircraft_types.csv` are rough placeholders.** Replace each with a sourced figure, either globally or per airline in its profile, before any result goes into the paper.
+** Default rates in `python/cost_model.py` and `data/aircraft_types.csv` are rough placeholders.** Replace each with a sourced figure, either globally or per airline in its profile, before any result goes into the paper.
 
 ## Known limitations (for the Methodology section)
 
