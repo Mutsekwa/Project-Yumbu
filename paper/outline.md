@@ -1,5 +1,7 @@
 # Paper 1: outline
 
+The current writing plan, with section-by-section structure, figures, working hypotheses and schedule, is the doc "Paper Writing Plan: Low-Cost but Not Affordable": https://claude.ai/artifact/XCCv7BDbEceMToerbn6RHx (private until shared). Data-quality notes and early findings: `paper/data-quality.md`.
+
 ## Title
 
 **Low-Cost but Not Affordable: Decomposing the Airfare Gap Between Kenya and Mature Low-Cost Markets**

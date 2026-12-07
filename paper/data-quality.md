@@ -43,3 +43,12 @@ handle, and what can only be stated as a limitation.
 - **Who flies.** National average income describes the typical citizen, not the typical passenger. The paper's claim concerns affordability for the population, so this is the right measure, but discuss it.
 - **Google Flights coverage.** Some African airlines may sell only through their own websites. `lcc_listed` and the manual validation show how big this problem is.
 - **Search budget.** A weekly run plus the monthly checks needs about 330 searches a month, more than one free SerpApi key provides.
+
+## E. Findings from the first four weeks (23 Nov to 7 Dec 2026)
+
+Working hypotheses, not results; see the writing plan for how each will be tested.
+
+- **Search-site coverage bias, measured.** On 7 December Jambojet was missing from 6 of 8 Kenyan searches and Safarilink never appears on Nairobi-Zanzibar. Without the manual Jambojet fares, Kenyan domestic fares came out 18% too high (27.4 instead of 23.2 US cents per km). Where an airline is listed, its price is accurate: Flightlink and Kenya Airways matched airline websites within about 1%.
+- **Return tickets in Africa cost less than two one-way tickets** (0.82-0.92 for Kenyan routes, 0.85 East Africa) but not in Europe (1.05). "2 x one-way" therefore overstates African return fares by roughly 10-15%. Dates of the return and one-way searches still differ; align them.
+- **Point of sale makes no difference**: Kenyan and US searches gave identical prices on all 7 routes tested (7 Dec). One more monthly check, then drop it.
+- **Distance-independent fare floors** at Jambojet ($38, then $58, on routes of 268-442 km), consistent with fixed shilling fare steps.
