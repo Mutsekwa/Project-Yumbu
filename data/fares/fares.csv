@@ -275,3 +275,13 @@ observed_on,route_id,origin,destination,trip_type,point_of_sale,horizon,departur
 2026-12-07,NBO-KGL,NBO,KGL,one_way,ke,14,2026-12-22,Tue,,15,319.0,Ethiopian,1,335.0,Kenya Airways,388.0,5,2,Ethiopian; Kenya Airways; Qatar Airways; RwandAir; Uganda Airlines,,,,,315,375,758,serpapi_google_flights,data/raw/2026-12-07/NBO-KGL_one_way_ke_14d.json.gz,
 2026-12-07,NBO-ZNZ,NBO,ZNZ,one_way,ke,14,2026-12-22,Tue,,15,214.0,Air Tanzania,1,275.0,Flightlink Limited,416.0,5,3,Air Tanzania; Ethiopian; Flightlink Limited; Kenya Airways; PrecisionAir; RwandAir,Jambojet,no,,,200,320,602,serpapi_google_flights,data/raw/2026-12-07/NBO-ZNZ_one_way_ke_14d.json.gz,
 2026-12-07,NBO-MGQ,NBO,MGQ,one_way,ke,14,2026-12-22,Tue,,15,565.0,Ethiopian,1,,,,0,0,EgyptAir; Ethiopian; Uganda Airlines,,,,,185,570,1002,serpapi_google_flights,data/raw/2026-12-07/NBO-MGQ_one_way_ke_14d.json.gz,
+2026-12-07,NBO-MBA,NBO,MBA,one_way,manual,14,2026-12-22,Tue,,15,106.6,Jambojet,0,106.6,Jambojet,,,,,Jambojet,yes,106.6,yes,,,423,manual,,jambojet.com
+2026-12-07,NBO-MBA,NBO,MBA,one_way,manual,45,2027-01-22,Fri,,46,58.0,Jambojet,0,58.0,Jambojet,,,,,Jambojet,yes,58.0,yes,,,423,manual,,jambojet.com
+2026-12-07,NBO-KIS,NBO,KIS,one_way,manual,45,2027-01-22,Fri,,46,68.0,Jambojet,0,68.0,Jambojet,,,,,Jambojet,yes,68.0,yes,,,280,manual,,jambojet.com
+2026-12-07,NBO-KIS,NBO,KIS,one_way,manual,14,2026-12-22,Tue,,15,131.4,Jambojet,0,131.4,Jambojet,,,,,Jambojet,yes,131.4,yes,,,280,manual,,jambojet.com
+2026-12-07,NBO-EDL,NBO,EDL,one_way,manual,14,2026-12-22,Tue,,15,75.7,Jambojet,0,75.7,Jambojet,,,,,Jambojet,yes,75.7,yes,,,268,manual,,jambojet.com
+2026-12-07,NBO-EDL,NBO,EDL,one_way,manual,45,2027-01-22,Fri,,46,58.0,Jambojet,0,58.0,Jambojet,,,,,Jambojet,yes,58.0,yes,,,268,manual,,jambojet.com
+2026-12-07,NBO-UKA,NBO,UKA,one_way,manual,14,2026-12-22,Tue,,15,106.6,Jambojet,0,106.6,Jambojet,,,,,Jambojet,yes,106.6,yes,,,442,manual,,jambojet.com
+2026-12-07,NBO-UKA,NBO,UKA,one_way,manual,45,2027-01-22,Fri,,46,106.6,Jambojet,0,106.6,Jambojet,,,,,Jambojet,yes,106.6,yes,,,442,manual,,jambojet.com
+2026-12-07,NBO-EBB,NBO,EBB,one_way,manual,14,2026-12-22,Tue,,15,177.0,Jambojet,0,177.0,Jambojet,,,,,Jambojet,yes,177.0,yes,,,521,manual,,jambojet.com
+2026-12-07,NBO-EBB,NBO,EBB,one_way,manual,45,2027-01-22,Fri,,46,177.0,Jambojet,0,177.0,Jambojet,,,,,Jambojet,yes,177.0,yes,,,521,manual,,jambojet.com
