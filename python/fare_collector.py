@@ -375,7 +375,26 @@ def departure_for(today, horizon):
     return today + timedelta(days=horizon + shift)
 
 
-def collect(routes, days_ahead, max_searches, trip="one_way", gl="us"):
+def already_collected(period, trip, gl):
+    """True if fares of this kind (trip type and point of sale) were already saved this week or month."""
+    today = date.today()
+    for f in read_csv(FARES_CSV):
+        f = normalise_fare_row(f)
+        if f.get("source") != "serpapi_google_flights" or f["trip_type"] != trip or f["point_of_sale"] != gl:
+            continue
+        observed = date.fromisoformat(f["observed_on"])
+        if period == "week" and observed.isocalendar()[:2] == today.isocalendar()[:2]:
+            return True
+        if period == "month" and (observed.year, observed.month) == (today.year, today.month):
+            return True
+    return False
+
+
+def collect(routes, days_ahead, max_searches, trip="one_way", gl="us", skip_if_done=None):
+    if skip_if_done and already_collected(skip_if_done, trip, gl):
+        print(f"Already collected {trip.replace('_', '-')} fares ({gl.upper()} point of sale) "
+              f"this {skip_if_done}; nothing to do.")
+        return
     keys = api_keys()
     if not keys:
         message = ("No SERPAPI_KEY found. Create a free key at serpapi.com and set it first "
@@ -608,6 +627,9 @@ def main():
     parser.add_argument("--trip", choices=["one_way", "return"], default="one_way",
                         help="return = round trip, coming back 7 days later")
     parser.add_argument("--gl", default="us", help="point of sale country code, e.g. ke")
+    parser.add_argument("--skip-if-done", choices=["week", "month"],
+                        help="do nothing if this kind of search already ran this week/month "
+                             "(lets a backup schedule fill in when a run was missed)")
     args = parser.parse_args()
 
     routes = [r for r in load_routes() if r.get("active", "yes").lower() == "yes"]
@@ -623,7 +645,7 @@ def main():
         manual_entry(routes)
     else:
         collect(routes, [int(d) for d in args.days.split(",")], args.max_searches,
-                trip=args.trip, gl=args.gl.lower())
+                trip=args.trip, gl=args.gl.lower(), skip_if_done=args.skip_if_done)
 
 
 if __name__ == "__main__":
