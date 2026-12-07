@@ -50,3 +50,13 @@ observed_on,route_id,origin,destination,departure_date,days_ahead,cheapest_usd,c
 2026-11-23,BLR-HYD,BLR,HYD,2027-01-07,45,53,IndiGo,1,63,IndiGo,35,55,455,serpapi_google_flights,
 2026-11-23,CGK-SIN,CGK,SIN,2026-12-07,14,57,Batik Air,0,57,Batik Air,55,120,882,serpapi_google_flights,
 2026-11-23,CGK-SIN,CGK,SIN,2027-01-07,45,68,Citilink Indonesia,0,68,Citilink Indonesia,,,882,serpapi_google_flights,
+2026-12-07,NBO-MBA,NBO,MBA,2026-12-22,15,106.6,Jambojet,0,106.6,Jambojet,,,423,manual,jambojet.com
+2026-12-07,NBO-MBA,NBO,MBA,2027-01-22,46,58.0,Jambojet,0,58.0,Jambojet,,,423,manual,jambojet.com
+2026-12-07,NBO-KIS,NBO,KIS,2027-01-22,46,68.0,Jambojet,0,68.0,Jambojet,,,280,manual,jambojet.com
+2026-12-07,NBO-KIS,NBO,KIS,2026-12-22,15,131.4,jambojet,0,131.4,jambojet,,,280,manual,jambojet.com
+2026-12-07,NBO-EDL,NBO,EDL,2026-12-22,15,75.7,jambojet,0,75.7,jambojet,,,268,manual,jambojet.com
+2026-12-07,NBO-EDL,NBO,EDL,2027-01-22,46,58.0,jambojet,0,58.0,jambojet,,,268,manual,jambojet.com
+2026-12-07,NBO-UKA,NBO,UKA,2026-12-22,15,106.6,jambojet,0,106.6,jambojet,,,442,manual,jambojet.com
+2026-12-07,NBO-UKA,NBO,UKA,2027-01-22,46,106.6,jambojet,0,106.6,jambojet,,,442,manual,jambojet.com
+2026-12-07,NBO-EBB,NBO,EBB,2026-12-22,15,177.0,jambojet,0,177.0,jambojet,,,521,manual,jambojet.com
+2026-12-07,NBO-EBB,NBO,EBB,2027-01-22,46,177.0,jambojet,0,177.0,jambojet,,,521,manual,jambojet.com
