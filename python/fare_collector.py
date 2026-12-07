@@ -508,10 +508,14 @@ def collect(routes, days_ahead, max_searches, trip="one_way", gl="us", skip_if_d
 # ---------------------------------------------------------------------------
 
 def manual_entry(routes):
+    """Type in fares checked by hand, e.g. on an airline's own website."""
     print("Type in a fare you found yourself. Leave the route empty to stop.")
+    print("Give the cheapest economy fare for one adult, with taxes, as shown before payment.")
     by_id = {r["route_id"]: r for r in routes}
     print("Routes: " + ", ".join(by_id))
-    rows = []
+    api_rows = [normalise_fare_row(f) for f in read_csv(FARES_CSV)
+                if f.get("source") == "serpapi_google_flights"]
+    rows, rate = [], {}
     while True:
         route_id = input("\nRoute (e.g. NBO-MBA): ").strip().upper()
         if not route_id:
@@ -522,25 +526,53 @@ def manual_entry(routes):
         route = by_id[route_id]
         try:
             departure = input("  Departure date (YYYY-MM-DD): ").strip()
-            days = (date.fromisoformat(departure) - date.today()).days
-            price = float(input("  Cheapest one-way fare in USD: ").strip())
+            dep = date.fromisoformat(departure)
+            back = input("  Return date (YYYY-MM-DD, leave empty for one-way): ").strip()
+            if back:
+                date.fromisoformat(back)
+            amount = float(input("  Fare (the number only): ").strip().replace(",", ""))
+            currency = (input("  Currency [USD]: ").strip() or "USD").upper()
+            if currency != "USD":
+                if currency not in rate:
+                    rate[currency] = float(input(f"  How many {currency} is 1 USD today? ").strip())
+                price = round(amount / rate[currency], 2)
+                print(f"  = ${price:.2f}")
+            else:
+                price = amount
             airline = input("  Airline: ").strip()
-            stops = int(input("  Stops (0 = nonstop): ").strip() or 0)
+            stops = int(input("  Stops (0 = nonstop) [0]: ").strip() or 0)
         except ValueError:
             print("  Couldn't read that, try again.")
             continue
         source = input("  Where did you check it? (e.g. jambojet.com): ").strip() or "manual"
+        if currency != "USD":
+            source += f"; {amount:,.0f} {currency} at {rate[currency]:g} per USD"
+
+        trip = "return" if back else "one_way"
+        # Use the nominal horizon of the automatic search for the same flight date, if there is one.
+        match = [f for f in api_rows if f["route_id"] == route_id and f["departure_date"] == departure
+                 and f["trip_type"] == trip]
+        days = (dep - date.today()).days
+        if not match:   # every route in a run shares its dates, so any route with this date will do
+            match = [f for f in api_rows if f["departure_date"] == departure and f["trip_type"] == trip]
+        horizon = match[-1]["horizon"] if match else days
+        lcc = route.get("typical_lcc", "")
+        is_lcc = bool(lcc) and same_airline(lcc, airline)
         rows.append({
             "observed_on": date.today().isoformat(), "route_id": route_id,
             "origin": route["origin"], "destination": route["destination"],
-            "trip_type": "one_way", "point_of_sale": "manual", "horizon": days,
-            "departure_date": departure, "days_ahead": days,
+            "trip_type": trip, "point_of_sale": "manual", "horizon": horizon,
+            "departure_date": departure, "departure_weekday": dep.strftime("%a"),
+            "return_date": back, "days_ahead": days,
             "cheapest_usd": price, "cheapest_airlines": airline, "cheapest_stops": stops,
             "nonstop_usd": price if stops == 0 else "", "nonstop_airlines": airline if stops == 0 else "",
+            "lcc": lcc, "lcc_listed": "yes" if is_lcc else "",
+            "lcc_min_usd": price if is_lcc else "", "lcc_nonstop": ("yes" if stops == 0 else "no") if is_lcc else "",
             "distance_km": route.get("distance_km", ""), "source": "manual", "notes": source,
         })
+        print(f"  Saved: {route_id} {departure}{' return ' + back if back else ''}, ${price:.2f}, {airline}")
     append_fares(rows)
-    print(f"Saved {len(rows)} fare(s).")
+    print(f"Saved {len(rows)} fare(s) to {FARES_CSV.relative_to(PROJECT_DIR)}.")
 
 
 def validation_sample(routes, size=6):
