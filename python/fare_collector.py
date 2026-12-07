@@ -601,26 +601,44 @@ def validation_sample(routes, size=6):
 
 
 def validation_report(fares):
-    """Compare manual checks with API fares for the same route and departure date."""
-    api = {}
+    """
+    Compare manual checks with the API for the same route, departure date, ticket type
+    and airline (airline fares come from carrier_fares.csv). A manual fare for an
+    airline that Google Flights didn't list is reported as missing, not as a price gap.
+    """
+    carriers = {}
+    for c in read_csv(CARRIER_CSV):
+        if c.get("point_of_sale") == "manual":
+            continue
+        price = c.get("min_nonstop_usd") or c.get("min_any_usd")
+        if price:
+            key = (c["route_id"], c["departure_date"], c.get("trip_type") or "one_way")
+            carriers.setdefault(key, []).append((c["airline"], float(price)))
+    pairs, missing = [], []
     for f in fares:
-        if f.get("source") == "serpapi_google_flights" and f.get("trip_type", "one_way") == "one_way":
-            price = f.get("nonstop_usd") or f.get("cheapest_usd")
-            if price:
-                api[(f["route_id"], f["departure_date"])] = float(price)
-    pairs = []
-    for f in fares:
-        if f.get("source") == "manual" and (f["route_id"], f["departure_date"]) in api:
-            manual = float(f.get("nonstop_usd") or f["cheapest_usd"])
-            pairs.append((f["route_id"], f["departure_date"], api[(f["route_id"], f["departure_date"])],
-                          manual, f.get("notes", "")))
-    if not pairs:
-        return
-    print("\nManual checks against Google Flights (same route and departure date):")
-    for route_id, day, a, m, note in pairs:
-        print(f"  {route_id:<8} {day}  API ${a:.0f}  manual ${m:.0f}  difference {100 * (m - a) / a:+.0f}%  ({note})")
-    diffs = [abs(m - a) / a for _, _, a, m, _ in pairs]
-    print(f"  Median absolute difference: {100 * statistics.median(diffs):.0f}% over {len(pairs)} checks")
+        if f.get("source") != "manual":
+            continue
+        trip = f.get("trip_type") or "one_way"
+        listed = carriers.get((f["route_id"], f["departure_date"], trip))
+        if listed is None:
+            continue                      # the API didn't search this date: nothing to compare
+        manual = float(f.get("nonstop_usd") or f["cheapest_usd"])
+        same = [p for a, p in listed if same_airline(f["cheapest_airlines"], a)]
+        if same:
+            pairs.append((f["route_id"], f["departure_date"], trip, f["cheapest_airlines"], min(same), manual))
+        else:
+            missing.append((f["route_id"], f["departure_date"], trip, f["cheapest_airlines"]))
+    if pairs:
+        print("\nManual checks against Google Flights (same route, date, ticket type and airline):")
+        for route_id, day, trip, airline, a, m in pairs:
+            print(f"  {route_id:<8} {day} {trip:<7} {airline[:18]:<18} API ${a:.0f}  manual ${m:.0f}  "
+                  f"difference {100 * (m - a) / a:+.0f}%")
+        diffs = [abs(m - a) / a for *_, a, m in pairs]
+        print(f"  Median absolute difference: {100 * statistics.median(diffs):.1f}% over {len(pairs)} checks")
+    if missing:
+        print("\nAirline found by hand but not listed by Google Flights on that search:")
+        for route_id, day, trip, airline in missing:
+            print(f"  {route_id:<8} {day} {trip:<7} {airline}")
 
 
 def summary(routes):

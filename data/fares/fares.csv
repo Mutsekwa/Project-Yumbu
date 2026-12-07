@@ -282,6 +282,11 @@ observed_on,route_id,origin,destination,trip_type,point_of_sale,horizon,departur
 2026-12-07,NBO-EDL,NBO,EDL,one_way,manual,14,2026-12-22,Tue,,15,75.7,Jambojet,0,75.7,Jambojet,,,,,Jambojet,yes,75.7,yes,,,268,manual,,jambojet.com
 2026-12-07,NBO-EDL,NBO,EDL,one_way,manual,45,2027-01-22,Fri,,46,58.0,Jambojet,0,58.0,Jambojet,,,,,Jambojet,yes,58.0,yes,,,268,manual,,jambojet.com
 2026-12-07,NBO-UKA,NBO,UKA,one_way,manual,14,2026-12-22,Tue,,15,106.6,Jambojet,0,106.6,Jambojet,,,,,Jambojet,yes,106.6,yes,,,442,manual,,jambojet.com
-2026-12-07,NBO-UKA,NBO,UKA,one_way,manual,45,2027-01-22,Fri,,46,106.6,Jambojet,0,106.6,Jambojet,,,,,Jambojet,yes,106.6,yes,,,442,manual,,jambojet.com
+2026-12-07,NBO-UKA,NBO,UKA,one_way,manual,45,2027-01-22,Fri,,46,83.5,Jambojet,0,83.5,Jambojet,,,,,Jambojet,yes,83.5,yes,,,442,manual,,jambojet.com (corrected 7 Dec)
 2026-12-07,NBO-EBB,NBO,EBB,one_way,manual,14,2026-12-22,Tue,,15,177.0,Jambojet,0,177.0,Jambojet,,,,,Jambojet,yes,177.0,yes,,,521,manual,,jambojet.com
 2026-12-07,NBO-EBB,NBO,EBB,one_way,manual,45,2027-01-22,Fri,,46,177.0,Jambojet,0,177.0,Jambojet,,,,,Jambojet,yes,177.0,yes,,,521,manual,,jambojet.com
+2026-12-07,NBO-LAU,NBO,LAU,one_way,manual,45,2027-01-22,Fri,,46,75.73,Jambojet,0,75.73,Jambojet,,,,,Jambojet,yes,75.73,yes,,,455,manual,,"jambojet.com; 9,800 KES at 129.4 per USD"
+2026-12-07,NBO-MYD,NBO,MYD,return,manual,30,2027-01-07,Thu,2027-01-14,31,137.56,Jambojet,0,137.56,Jambojet,,,,,Jambojet,yes,137.56,yes,,,412,manual,,"jambojet.com; 17,800 KES at 129.4 per USD"
+2026-12-07,NBO-UKA,NBO,UKA,return,manual,30,2027-01-07,Thu,2027-01-14,31,137.56,Jambojet,0,137.56,Jambojet,,,,,Jambojet,yes,137.56,yes,,,442,manual,,"jambojet.com; 17,800 KES at 129.4 per USD"
+2026-12-07,NBO-ZNZ,NBO,ZNZ,one_way,manual,14,2026-12-22,Tue,,15,275.0,Flightlink Limited,0,275.0,Flightlink Limited,,,,,,,,,,,602,manual,,"flightlink.co.tz; also Safarilink 416, Kenya Airways 418"
+2026-12-07,NBO-ZNZ,NBO,ZNZ,one_way,manual,45,2027-01-22,Fri,,46,205.0,Flightlink Limited,0,205.0,Flightlink Limited,,,,,,,,,,,602,manual,,"flightlink.co.tz; also Safarilink 311.5, Kenya Airways 321"
