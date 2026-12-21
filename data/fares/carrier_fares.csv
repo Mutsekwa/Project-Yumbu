@@ -1376,3 +1376,343 @@ observed_on,route_id,trip_type,point_of_sale,horizon,departure_date,days_ahead,a
 2026-12-14,SCL-CCP,one_way,us,14,2026-12-30,16,LATAM,9,36.0,36.0
 2026-12-14,SCL-CCP,one_way,us,45,2027-01-30,47,JetSMART,2,26.0,26.0
 2026-12-14,SCL-CCP,one_way,us,45,2027-01-30,47,LATAM,6,28.0,28.0
+2026-12-21,NBO-MBA,one_way,us,14,2027-01-07,17,Jambojet Limited,9,67.0,67.0
+2026-12-21,NBO-MBA,one_way,us,14,2027-01-07,17,Kenya Airways,4,73.0,73.0
+2026-12-21,NBO-MBA,one_way,us,14,2027-01-07,17,Skyward Express,5,71.0,71.0
+2026-12-21,NBO-MBA,one_way,us,45,2027-02-07,48,Jambojet Limited,11,67.0,67.0
+2026-12-21,NBO-MBA,one_way,us,45,2027-02-07,48,Kenya Airways,8,73.0,73.0
+2026-12-21,NBO-KIS,one_way,us,14,2027-01-07,17,Jambojet Limited,6,60.0,60.0
+2026-12-21,NBO-KIS,one_way,us,14,2027-01-07,17,Kenya Airways,1,76.0,76.0
+2026-12-21,NBO-KIS,one_way,us,14,2027-01-07,17,Safarilink,2,68.0,68.0
+2026-12-21,NBO-KIS,one_way,us,45,2027-02-07,48,Jambojet Limited,7,55.0,55.0
+2026-12-21,NBO-KIS,one_way,us,45,2027-02-07,48,Kenya Airways,3,76.0,76.0
+2026-12-21,NBO-KIS,one_way,us,45,2027-02-07,48,Safarilink,2,68.0,68.0
+2026-12-21,NBO-EDL,one_way,us,14,2027-01-07,17,Jambojet Limited,6,67.0,67.0
+2026-12-21,NBO-EDL,one_way,us,45,2027-02-07,48,Jambojet Limited,6,59.0,59.0
+2026-12-21,NBO-MYD,one_way,us,14,2027-01-07,17,Jambojet Limited,4,54.0,54.0
+2026-12-21,NBO-UKA,one_way,us,14,2027-01-07,17,Jambojet Limited,3,75.0,75.0
+2026-12-21,NBO-UKA,one_way,us,45,2027-02-07,48,Jambojet Limited,3,54.0,54.0
+2026-12-21,NBO-LAU,one_way,us,14,2027-01-07,17,Jambojet Limited,1,129.0,129.0
+2026-12-21,NBO-LAU,one_way,us,45,2027-02-07,48,Jambojet Limited,1,86.0,86.0
+2026-12-21,NBO-EBB,one_way,us,14,2027-01-07,17,Air Tanzania,0,,400.0
+2026-12-21,NBO-EBB,one_way,us,14,2027-01-07,17,Ethiopian,0,,268.0
+2026-12-21,NBO-EBB,one_way,us,14,2027-01-07,17,Jambojet Limited,1,173.0,173.0
+2026-12-21,NBO-EBB,one_way,us,14,2027-01-07,17,Kenya Airways,4,258.0,258.0
+2026-12-21,NBO-EBB,one_way,us,14,2027-01-07,17,Qatar Airways,0,,364.0
+2026-12-21,NBO-EBB,one_way,us,14,2027-01-07,17,RwandAir,0,,285.0
+2026-12-21,NBO-EBB,one_way,us,14,2027-01-07,17,Safarilink,2,268.0,268.0
+2026-12-21,NBO-EBB,one_way,us,14,2027-01-07,17,Uganda Airlines,3,287.0,287.0
+2026-12-21,NBO-EBB,one_way,us,45,2027-02-07,48,Air Tanzania,0,,316.0
+2026-12-21,NBO-EBB,one_way,us,45,2027-02-07,48,EgyptAir,0,,604.0
+2026-12-21,NBO-EBB,one_way,us,45,2027-02-07,48,Ethiopian,0,,177.0
+2026-12-21,NBO-EBB,one_way,us,45,2027-02-07,48,Ethiopian + flydubai,0,,1303.0
+2026-12-21,NBO-EBB,one_way,us,45,2027-02-07,48,Kenya Airways,4,258.0,258.0
+2026-12-21,NBO-EBB,one_way,us,45,2027-02-07,48,Qatar Airways,0,,483.0
+2026-12-21,NBO-EBB,one_way,us,45,2027-02-07,48,RwandAir,0,,285.0
+2026-12-21,NBO-EBB,one_way,us,45,2027-02-07,48,Safarilink,3,260.0,260.0
+2026-12-21,NBO-EBB,one_way,us,45,2027-02-07,48,Uganda Airlines,3,261.0,261.0
+2026-12-21,NBO-DAR,one_way,us,14,2027-01-07,17,Air Tanzania,2,264.0,264.0
+2026-12-21,NBO-DAR,one_way,us,14,2027-01-07,17,Ethiopian,0,,431.0
+2026-12-21,NBO-DAR,one_way,us,14,2027-01-07,17,Flightlink Limited,1,225.0,225.0
+2026-12-21,NBO-DAR,one_way,us,14,2027-01-07,17,Kenya Airways,3,280.0,280.0
+2026-12-21,NBO-DAR,one_way,us,14,2027-01-07,17,Kenya Airways + South African,0,,971.0
+2026-12-21,NBO-DAR,one_way,us,14,2027-01-07,17,PrecisionAir,0,,314.0
+2026-12-21,NBO-DAR,one_way,us,14,2027-01-07,17,RwandAir,0,,339.0
+2026-12-21,NBO-DAR,one_way,us,14,2027-01-07,17,RwandAir + South African,0,,1373.0
+2026-12-21,NBO-DAR,one_way,us,14,2027-01-07,17,Uganda Airlines,0,,445.0
+2026-12-21,NBO-DAR,one_way,us,45,2027-02-07,48,Air Tanzania,1,193.0,193.0
+2026-12-21,NBO-DAR,one_way,us,45,2027-02-07,48,Ethiopian,0,,342.0
+2026-12-21,NBO-DAR,one_way,us,45,2027-02-07,48,Flightlink Limited,1,225.0,225.0
+2026-12-21,NBO-DAR,one_way,us,45,2027-02-07,48,Kenya Airways,4,280.0,280.0
+2026-12-21,NBO-DAR,one_way,us,45,2027-02-07,48,PrecisionAir,0,,314.0
+2026-12-21,NBO-DAR,one_way,us,45,2027-02-07,48,RwandAir,0,,339.0
+2026-12-21,NBO-DAR,one_way,us,45,2027-02-07,48,Uganda Airlines,0,,364.0
+2026-12-21,NBO-KGL,one_way,us,14,2027-01-07,17,Ethiopian,0,,369.0
+2026-12-21,NBO-KGL,one_way,us,14,2027-01-07,17,Kenya Airways,1,376.0,376.0
+2026-12-21,NBO-KGL,one_way,us,14,2027-01-07,17,RwandAir,3,388.0,388.0
+2026-12-21,NBO-KGL,one_way,us,14,2027-01-07,17,Uganda Airlines,0,,408.0
+2026-12-21,NBO-KGL,one_way,us,14,2027-01-07,17,Uganda Airlines + RwandAir,0,,543.0
+2026-12-21,NBO-KGL,one_way,us,45,2027-02-07,48,Ethiopian,0,,304.0
+2026-12-21,NBO-KGL,one_way,us,45,2027-02-07,48,Kenya Airways,3,376.0,376.0
+2026-12-21,NBO-KGL,one_way,us,45,2027-02-07,48,Qatar Airways,0,,340.0
+2026-12-21,NBO-KGL,one_way,us,45,2027-02-07,48,RwandAir,3,388.0,388.0
+2026-12-21,NBO-KGL,one_way,us,45,2027-02-07,48,Uganda Airlines,0,,339.0
+2026-12-21,NBO-KGL,one_way,us,45,2027-02-07,48,Uganda Airlines + RwandAir,0,,521.0
+2026-12-21,NBO-ZNZ,one_way,us,14,2027-01-07,17,Air Tanzania,0,,220.0
+2026-12-21,NBO-ZNZ,one_way,us,14,2027-01-07,17,Ethiopian,0,,301.0
+2026-12-21,NBO-ZNZ,one_way,us,14,2027-01-07,17,Ethiopian + Air Tanzania,0,,1069.0
+2026-12-21,NBO-ZNZ,one_way,us,14,2027-01-07,17,Flightlink Limited,1,225.0,225.0
+2026-12-21,NBO-ZNZ,one_way,us,14,2027-01-07,17,Kenya Airways,2,349.0,349.0
+2026-12-21,NBO-ZNZ,one_way,us,14,2027-01-07,17,PrecisionAir,1,385.0,385.0
+2026-12-21,NBO-ZNZ,one_way,us,14,2027-01-07,17,RwandAir,0,,350.0
+2026-12-21,NBO-ZNZ,one_way,us,14,2027-01-07,17,Uganda Airlines,0,,638.0
+2026-12-21,NBO-ZNZ,one_way,us,45,2027-02-07,48,Air Cairo,0,,421.0
+2026-12-21,NBO-ZNZ,one_way,us,45,2027-02-07,48,Air Tanzania,1,305.0,164.0
+2026-12-21,NBO-ZNZ,one_way,us,45,2027-02-07,48,Airlink,0,,785.0
+2026-12-21,NBO-ZNZ,one_way,us,45,2027-02-07,48,Ethiopian,0,,292.0
+2026-12-21,NBO-ZNZ,one_way,us,45,2027-02-07,48,Flightlink Limited,1,206.0,206.0
+2026-12-21,NBO-ZNZ,one_way,us,45,2027-02-07,48,Kenya Airways,3,349.0,349.0
+2026-12-21,NBO-ZNZ,one_way,us,45,2027-02-07,48,PrecisionAir,1,326.0,326.0
+2026-12-21,NBO-ZNZ,one_way,us,45,2027-02-07,48,RwandAir,0,,350.0
+2026-12-21,NBO-ZNZ,one_way,us,45,2027-02-07,48,Uganda Airlines,0,,448.0
+2026-12-21,NBO-MGQ,one_way,us,14,2027-01-07,17,Daallo Airlines,1,191.0,191.0
+2026-12-21,NBO-MGQ,one_way,us,14,2027-01-07,17,Ethiopian,0,,565.0
+2026-12-21,NBO-MGQ,one_way,us,14,2027-01-07,17,Uganda Airlines,0,,603.0
+2026-12-21,NBO-MGQ,one_way,us,45,2027-02-07,48,Daallo Airlines,1,191.0,191.0
+2026-12-21,NBO-MGQ,one_way,us,45,2027-02-07,48,Ethiopian,0,,565.0
+2026-12-21,NBO-MGQ,one_way,us,45,2027-02-07,48,Kenya Airways + Ethiopian,0,,784.0
+2026-12-21,NBO-MGQ,one_way,us,45,2027-02-07,48,Uganda Airlines,0,,575.0
+2026-12-21,JNB-CPT,one_way,us,14,2027-01-07,17,Airlink,8,96.0,96.0
+2026-12-21,JNB-CPT,one_way,us,14,2027-01-07,17,CemAir Pty,4,215.0,215.0
+2026-12-21,JNB-CPT,one_way,us,14,2027-01-07,17,FlySafair,21,91.0,91.0
+2026-12-21,JNB-CPT,one_way,us,14,2027-01-07,17,LIFT Airline,9,90.0,90.0
+2026-12-21,JNB-CPT,one_way,us,14,2027-01-07,17,South African,9,111.0,111.0
+2026-12-21,JNB-CPT,one_way,us,14,2027-01-07,17,South African + CemAir Pty,0,,269.0
+2026-12-21,JNB-CPT,one_way,us,45,2027-02-07,48,Airlink,6,113.0,113.0
+2026-12-21,JNB-CPT,one_way,us,45,2027-02-07,48,CemAir Pty,2,160.0,160.0
+2026-12-21,JNB-CPT,one_way,us,45,2027-02-07,48,FlySafair,22,109.0,109.0
+2026-12-21,JNB-CPT,one_way,us,45,2027-02-07,48,LIFT Airline,7,249.0,249.0
+2026-12-21,JNB-CPT,one_way,us,45,2027-02-07,48,South African,10,169.0,169.0
+2026-12-21,JNB-CPT,one_way,us,45,2027-02-07,48,South African + CemAir Pty,0,,231.0
+2026-12-21,LOS-ABV,one_way,us,14,2027-01-07,17,ASKY,0,,1523.0
+2026-12-21,LOS-ABV,one_way,us,14,2027-01-07,17,Aero Nigeria,3,98.0,98.0
+2026-12-21,LOS-ABV,one_way,us,14,2027-01-07,17,Air Cote D'Ivoire,0,,759.0
+2026-12-21,LOS-ABV,one_way,us,14,2027-01-07,17,Air Peace,9,83.0,83.0
+2026-12-21,LOS-ABV,one_way,us,14,2027-01-07,17,Arik Air,3,124.0,124.0
+2026-12-21,LOS-ABV,one_way,us,14,2027-01-07,17,Green Africa Airways,2,87.0,87.0
+2026-12-21,LOS-ABV,one_way,us,14,2027-01-07,17,Ibom Air,4,136.0,136.0
+2026-12-21,LOS-ABV,one_way,us,14,2027-01-07,17,Rano Air,1,138.0,138.0
+2026-12-21,LOS-ABV,one_way,us,14,2027-01-07,17,Royal Air Maroc,0,,1389.0
+2026-12-21,LOS-ABV,one_way,us,14,2027-01-07,17,United Nigeria Airlines,5,101.0,101.0
+2026-12-21,LOS-ABV,one_way,us,45,2027-02-07,48,Air Cote D'Ivoire,0,,778.0
+2026-12-21,LOS-ABV,one_way,us,45,2027-02-07,48,Air Peace,5,87.0,87.0
+2026-12-21,LOS-ABV,one_way,us,45,2027-02-07,48,Green Africa Airways,1,71.0,71.0
+2026-12-21,LOS-ABV,one_way,us,45,2027-02-07,48,Ibom Air,3,90.0,90.0
+2026-12-21,LOS-ABV,one_way,us,45,2027-02-07,48,United Nigeria Airlines,7,82.0,82.0
+2026-12-21,STN-DUB,one_way,us,14,2027-01-07,17,Royal Air Maroc + Iberia,0,,914.0
+2026-12-21,STN-DUB,one_way,us,14,2027-01-07,17,Ryanair,7,22.0,22.0
+2026-12-21,STN-DUB,one_way,us,14,2027-01-07,17,Turkish Airlines,0,,387.0
+2026-12-21,STN-DUB,one_way,us,45,2027-02-07,48,Ryanair,12,20.0,20.0
+2026-12-21,STN-DUB,one_way,us,45,2027-02-07,48,Turkish Airlines,0,,340.0
+2026-12-21,LTN-AMS,one_way,us,14,2027-01-07,17,easyJet,3,53.0,53.0
+2026-12-21,LTN-AMS,one_way,us,45,2027-02-07,48,easyJet,5,48.0,48.0
+2026-12-21,BUD-BER,one_way,us,14,2027-01-07,17,Air France,0,,175.0
+2026-12-21,BUD-BER,one_way,us,14,2027-01-07,17,Austrian,0,,170.0
+2026-12-21,BUD-BER,one_way,us,14,2027-01-07,17,Brussels Airlines,0,,173.0
+2026-12-21,BUD-BER,one_way,us,14,2027-01-07,17,KLM,0,,171.0
+2026-12-21,BUD-BER,one_way,us,14,2027-01-07,17,LOT,0,,203.0
+2026-12-21,BUD-BER,one_way,us,14,2027-01-07,17,Lufthansa,0,,175.0
+2026-12-21,BUD-BER,one_way,us,14,2027-01-07,17,Lufthansa + Lufthansa City Airlines,0,,178.0
+2026-12-21,BUD-BER,one_way,us,14,2027-01-07,17,Ryanair,1,54.0,54.0
+2026-12-21,BUD-BER,one_way,us,14,2027-01-07,17,SWISS,0,,171.0
+2026-12-21,BUD-BER,one_way,us,14,2027-01-07,17,SWISS + Eurowings,0,,342.0
+2026-12-21,BUD-BER,one_way,us,14,2027-01-07,17,Scandinavian Airlines,0,,246.0
+2026-12-21,BUD-BER,one_way,us,14,2027-01-07,17,Wizz Air,1,91.0,91.0
+2026-12-21,BUD-BER,one_way,us,45,2027-02-07,48,Air Serbia,0,,95.0
+2026-12-21,BUD-BER,one_way,us,45,2027-02-07,48,Austrian,0,,150.0
+2026-12-21,BUD-BER,one_way,us,45,2027-02-07,48,KLM,0,,134.0
+2026-12-21,BUD-BER,one_way,us,45,2027-02-07,48,Lufthansa,0,,165.0
+2026-12-21,BUD-BER,one_way,us,45,2027-02-07,48,Norwegian,0,,194.0
+2026-12-21,BUD-BER,one_way,us,45,2027-02-07,48,Ryanair,2,36.0,36.0
+2026-12-21,BUD-BER,one_way,us,45,2027-02-07,48,SWISS,0,,151.0
+2026-12-21,BUD-BER,one_way,us,45,2027-02-07,48,Wizz Air,1,29.0,29.0
+2026-12-21,BGY-NAP,one_way,us,14,2027-01-07,17,Pegasus + ITA,0,,728.0
+2026-12-21,BGY-NAP,one_way,us,14,2027-01-07,17,Pegasus + Lufthansa,0,,591.0
+2026-12-21,BGY-NAP,one_way,us,14,2027-01-07,17,Pegasus + Turkish Airlines + ITA,0,,793.0
+2026-12-21,BGY-NAP,one_way,us,14,2027-01-07,17,Ryanair,3,17.0,17.0
+2026-12-21,BGY-NAP,one_way,us,14,2027-01-07,17,flydubai,0,,1793.0
+2026-12-21,BGY-NAP,one_way,us,45,2027-02-07,48,Pegasus + ITA,0,,447.0
+2026-12-21,BGY-NAP,one_way,us,45,2027-02-07,48,Pegasus + Lufthansa,0,,465.0
+2026-12-21,BGY-NAP,one_way,us,45,2027-02-07,48,Pegasus + Turkish Airlines + ITA,0,,451.0
+2026-12-21,BGY-NAP,one_way,us,45,2027-02-07,48,Ryanair,4,23.0,23.0
+2026-12-21,BGY-NAP,one_way,us,45,2027-02-07,48,flydubai,0,,1152.0
+2026-12-21,OSL-BGO,one_way,us,14,2027-01-07,17,Finnair,0,,329.0
+2026-12-21,OSL-BGO,one_way,us,14,2027-01-07,17,KLM,0,,443.0
+2026-12-21,OSL-BGO,one_way,us,14,2027-01-07,17,KLM + Scandinavian Airlines,0,,422.0
+2026-12-21,OSL-BGO,one_way,us,14,2027-01-07,17,Lufthansa,0,,494.0
+2026-12-21,OSL-BGO,one_way,us,14,2027-01-07,17,Norwegian,10,78.0,78.0
+2026-12-21,OSL-BGO,one_way,us,14,2027-01-07,17,Scandinavian Airlines,9,81.0,81.0
+2026-12-21,OSL-BGO,one_way,us,14,2027-01-07,17,Scandinavian Airlines + KLM,0,,419.0
+2026-12-21,OSL-BGO,one_way,us,45,2027-02-07,48,Air France,0,,283.0
+2026-12-21,OSL-BGO,one_way,us,45,2027-02-07,48,KLM,0,,327.0
+2026-12-21,OSL-BGO,one_way,us,45,2027-02-07,48,Norwegian,13,80.0,80.0
+2026-12-21,OSL-BGO,one_way,us,45,2027-02-07,48,Scandinavian Airlines,8,82.0,82.0
+2026-12-21,OSL-BGO,one_way,us,45,2027-02-07,48,Scandinavian Airlines + KLM,0,,349.0
+2026-12-21,BCN-PMI,one_way,us,14,2027-01-07,17,Air Europa,5,40.0,40.0
+2026-12-21,BCN-PMI,one_way,us,14,2027-01-07,17,Iberia,0,,253.0
+2026-12-21,BCN-PMI,one_way,us,14,2027-01-07,17,Ryanair,1,38.0,38.0
+2026-12-21,BCN-PMI,one_way,us,14,2027-01-07,17,SWISS,0,,284.0
+2026-12-21,BCN-PMI,one_way,us,14,2027-01-07,17,Vueling,12,30.0,30.0
+2026-12-21,BCN-PMI,one_way,us,45,2027-02-07,48,Air Europa,5,40.0,40.0
+2026-12-21,BCN-PMI,one_way,us,45,2027-02-07,48,Iberia,0,,253.0
+2026-12-21,BCN-PMI,one_way,us,45,2027-02-07,48,Lufthansa,0,,364.0
+2026-12-21,BCN-PMI,one_way,us,45,2027-02-07,48,Ryanair,4,31.0,31.0
+2026-12-21,BCN-PMI,one_way,us,45,2027-02-07,48,SWISS,0,,257.0
+2026-12-21,BCN-PMI,one_way,us,45,2027-02-07,48,SWISS + Edelweiss Air,0,,267.0
+2026-12-21,BCN-PMI,one_way,us,45,2027-02-07,48,Vueling,10,22.0,22.0
+2026-12-21,DAL-HOU,one_way,us,14,2027-01-07,17,JSX,4,199.0,199.0
+2026-12-21,DAL-HOU,one_way,us,14,2027-01-07,17,Southwest,12,179.0,179.0
+2026-12-21,DAL-HOU,one_way,us,45,2027-02-07,48,JSX,3,229.0,229.0
+2026-12-21,DAL-HOU,one_way,us,45,2027-02-07,48,Southwest,12,148.0,148.0
+2026-12-21,LAS-LAX,one_way,us,14,2027-01-07,17,Alaska,0,,151.0
+2026-12-21,LAS-LAX,one_way,us,14,2027-01-07,17,American,5,141.0,141.0
+2026-12-21,LAS-LAX,one_way,us,14,2027-01-07,17,Contour Airlines,0,,154.0
+2026-12-21,LAS-LAX,one_way,us,14,2027-01-07,17,Delta,5,141.0,141.0
+2026-12-21,LAS-LAX,one_way,us,14,2027-01-07,17,Frontier,2,67.0,67.0
+2026-12-21,LAS-LAX,one_way,us,14,2027-01-07,17,JSX,1,359.0,359.0
+2026-12-21,LAS-LAX,one_way,us,14,2027-01-07,17,Southwest,6,141.0,141.0
+2026-12-21,LAS-LAX,one_way,us,14,2027-01-07,17,United,6,141.0,141.0
+2026-12-21,LAS-LAX,one_way,us,45,2027-02-07,48,Alaska,0,,143.0
+2026-12-21,LAS-LAX,one_way,us,45,2027-02-07,48,American,5,133.0,133.0
+2026-12-21,LAS-LAX,one_way,us,45,2027-02-07,48,Delta,5,133.0,133.0
+2026-12-21,LAS-LAX,one_way,us,45,2027-02-07,48,Frontier,3,75.0,73.0
+2026-12-21,LAS-LAX,one_way,us,45,2027-02-07,48,JSX,2,409.0,409.0
+2026-12-21,LAS-LAX,one_way,us,45,2027-02-07,48,Southwest,8,133.0,133.0
+2026-12-21,LAS-LAX,one_way,us,45,2027-02-07,48,United,6,133.0,133.0
+2026-12-21,LAS-PHX,one_way,us,14,2027-01-07,17,Alaska,0,,182.0
+2026-12-21,LAS-PHX,one_way,us,14,2027-01-07,17,American,6,172.0,172.0
+2026-12-21,LAS-PHX,one_way,us,14,2027-01-07,17,Contour Airlines,0,,146.0
+2026-12-21,LAS-PHX,one_way,us,14,2027-01-07,17,Delta,0,,182.0
+2026-12-21,LAS-PHX,one_way,us,14,2027-01-07,17,Frontier,3,89.0,89.0
+2026-12-21,LAS-PHX,one_way,us,14,2027-01-07,17,Southwest,11,172.0,172.0
+2026-12-21,LAS-PHX,one_way,us,14,2027-01-07,17,United,0,,182.0
+2026-12-21,LAS-PHX,one_way,us,45,2027-02-07,48,Alaska,0,,74.0
+2026-12-21,LAS-PHX,one_way,us,45,2027-02-07,48,American,6,64.0,64.0
+2026-12-21,LAS-PHX,one_way,us,45,2027-02-07,48,Delta,0,,79.0
+2026-12-21,LAS-PHX,one_way,us,45,2027-02-07,48,Frontier,3,24.0,24.0
+2026-12-21,LAS-PHX,one_way,us,45,2027-02-07,48,Southwest,10,64.0,64.0
+2026-12-21,LAS-PHX,one_way,us,45,2027-02-07,48,United,0,,109.0
+2026-12-21,ATL-MCO,one_way,us,14,2027-01-07,17,Delta,16,189.0,189.0
+2026-12-21,ATL-MCO,one_way,us,14,2027-01-07,17,Frontier,4,55.0,55.0
+2026-12-21,ATL-MCO,one_way,us,14,2027-01-07,17,JetBlue,0,,100.0
+2026-12-21,ATL-MCO,one_way,us,14,2027-01-07,17,Southwest,3,100.0,100.0
+2026-12-21,ATL-MCO,one_way,us,45,2027-02-07,48,American,0,,169.0
+2026-12-21,ATL-MCO,one_way,us,45,2027-02-07,48,Delta,17,69.0,69.0
+2026-12-21,ATL-MCO,one_way,us,45,2027-02-07,48,Frontier,5,29.0,29.0
+2026-12-21,ATL-MCO,one_way,us,45,2027-02-07,48,JetBlue,0,,70.0
+2026-12-21,ATL-MCO,one_way,us,45,2027-02-07,48,Southwest,3,60.0,60.0
+2026-12-21,YVR-YYC,one_way,us,14,2027-01-07,17,Air Canada,11,80.0,80.0
+2026-12-21,YVR-YYC,one_way,us,14,2027-01-07,17,Flair Airlines,3,53.0,53.0
+2026-12-21,YVR-YYC,one_way,us,14,2027-01-07,17,WestJet,12,80.0,80.0
+2026-12-21,YVR-YYC,one_way,us,45,2027-02-07,48,Air Canada,9,62.0,62.0
+2026-12-21,YVR-YYC,one_way,us,45,2027-02-07,48,Flair Airlines,3,53.0,53.0
+2026-12-21,YVR-YYC,one_way,us,45,2027-02-07,48,WestJet,13,62.0,62.0
+2026-12-21,KUL-SIN,one_way,us,14,2027-01-07,17,AirAsia,10,29.0,29.0
+2026-12-21,KUL-SIN,one_way,us,14,2027-01-07,17,Batik Air,4,32.0,32.0
+2026-12-21,KUL-SIN,one_way,us,14,2027-01-07,17,Cathay Pacific,0,,621.0
+2026-12-21,KUL-SIN,one_way,us,14,2027-01-07,17,China Southern,0,,438.0
+2026-12-21,KUL-SIN,one_way,us,14,2027-01-07,17,Ethiopian,1,88.0,88.0
+2026-12-21,KUL-SIN,one_way,us,14,2027-01-07,17,Garuda Indonesia,0,,283.0
+2026-12-21,KUL-SIN,one_way,us,14,2027-01-07,17,Gulf Air,1,119.0,119.0
+2026-12-21,KUL-SIN,one_way,us,14,2027-01-07,17,Hainan,0,,306.0
+2026-12-21,KUL-SIN,one_way,us,14,2027-01-07,17,Malaysia Airlines,7,134.0,134.0
+2026-12-21,KUL-SIN,one_way,us,14,2027-01-07,17,Malaysia Airlines + Cathay Pacific,0,,714.0
+2026-12-21,KUL-SIN,one_way,us,14,2027-01-07,17,Malaysia Airlines + Garuda Indonesia,0,,521.0
+2026-12-21,KUL-SIN,one_way,us,14,2027-01-07,17,Malaysia Airlines + Philippine Airlines,0,,610.0
+2026-12-21,KUL-SIN,one_way,us,14,2027-01-07,17,Philippine Airlines,0,,463.0
+2026-12-21,KUL-SIN,one_way,us,14,2027-01-07,17,Royal Brunei,0,,869.0
+2026-12-21,KUL-SIN,one_way,us,14,2027-01-07,17,Scoot,5,33.0,33.0
+2026-12-21,KUL-SIN,one_way,us,14,2027-01-07,17,Shanghai Airlines + China Eastern,0,,415.0
+2026-12-21,KUL-SIN,one_way,us,14,2027-01-07,17,Shenzhen,0,,407.0
+2026-12-21,KUL-SIN,one_way,us,14,2027-01-07,17,Singapore Airlines,8,145.0,145.0
+2026-12-21,KUL-SIN,one_way,us,14,2027-01-07,17,THAI,0,,1484.0
+2026-12-21,KUL-SIN,one_way,us,45,2027-02-07,48,AirAsia,11,50.0,50.0
+2026-12-21,KUL-SIN,one_way,us,45,2027-02-07,48,Batik Air,4,98.0,98.0
+2026-12-21,KUL-SIN,one_way,us,45,2027-02-07,48,Cathay Pacific,0,,588.0
+2026-12-21,KUL-SIN,one_way,us,45,2027-02-07,48,China Southern,0,,489.0
+2026-12-21,KUL-SIN,one_way,us,45,2027-02-07,48,Ethiopian,1,145.0,145.0
+2026-12-21,KUL-SIN,one_way,us,45,2027-02-07,48,Gulf Air,1,304.0,304.0
+2026-12-21,KUL-SIN,one_way,us,45,2027-02-07,48,Hainan,0,,475.0
+2026-12-21,KUL-SIN,one_way,us,45,2027-02-07,48,Malaysia Airlines,9,151.0,151.0
+2026-12-21,KUL-SIN,one_way,us,45,2027-02-07,48,Malaysia Airlines + Cathay Pacific,0,,657.0
+2026-12-21,KUL-SIN,one_way,us,45,2027-02-07,48,Malaysia Airlines + Philippine Airlines,0,,588.0
+2026-12-21,KUL-SIN,one_way,us,45,2027-02-07,48,Philippine Airlines,0,,425.0
+2026-12-21,KUL-SIN,one_way,us,45,2027-02-07,48,Philippine Airlines + Singapore Airlines,0,,899.0
+2026-12-21,KUL-SIN,one_way,us,45,2027-02-07,48,Royal Brunei,0,,869.0
+2026-12-21,KUL-SIN,one_way,us,45,2027-02-07,48,Scoot,4,123.0,123.0
+2026-12-21,KUL-SIN,one_way,us,45,2027-02-07,48,Shenzhen,0,,465.0
+2026-12-21,KUL-SIN,one_way,us,45,2027-02-07,48,Singapore Airlines,7,184.0,184.0
+2026-12-21,KUL-SIN,one_way,us,45,2027-02-07,48,THAI,0,,1484.0
+2026-12-21,BKK-CNX,one_way,us,14,2027-01-07,17,Bangkok Airways,4,120.0,120.0
+2026-12-21,BKK-CNX,one_way,us,14,2027-01-07,17,China Southern,0,,331.0
+2026-12-21,BKK-CNX,one_way,us,14,2027-01-07,17,Malaysia Airlines,0,,323.0
+2026-12-21,BKK-CNX,one_way,us,14,2027-01-07,17,THAI,9,94.0,94.0
+2026-12-21,BKK-CNX,one_way,us,14,2027-01-07,17,Thai AirAsia,6,52.0,52.0
+2026-12-21,BKK-CNX,one_way,us,14,2027-01-07,17,Thai Vietjet Air,11,50.0,50.0
+2026-12-21,BKK-CNX,one_way,us,45,2027-02-07,48,Bangkok Airways,4,98.0,98.0
+2026-12-21,BKK-CNX,one_way,us,45,2027-02-07,48,China Southern,0,,382.0
+2026-12-21,BKK-CNX,one_way,us,45,2027-02-07,48,THAI,7,69.0,69.0
+2026-12-21,BKK-CNX,one_way,us,45,2027-02-07,48,Thai AirAsia,6,48.0,48.0
+2026-12-21,BKK-CNX,one_way,us,45,2027-02-07,48,Thai Vietjet Air,11,60.0,60.0
+2026-12-21,MNL-CEB,one_way,us,14,2027-01-07,17,Cebu Pacific,16,41.0,41.0
+2026-12-21,MNL-CEB,one_way,us,14,2027-01-07,17,Philippine Airlines,12,39.0,39.0
+2026-12-21,MNL-CEB,one_way,us,14,2027-01-07,17,Philippines AirAsia,5,48.0,48.0
+2026-12-21,MNL-CEB,one_way,us,45,2027-02-07,48,Cebu Pacific,16,32.0,32.0
+2026-12-21,MNL-CEB,one_way,us,45,2027-02-07,48,Philippine Airlines,13,33.0,33.0
+2026-12-21,MNL-CEB,one_way,us,45,2027-02-07,48,Philippines AirAsia,5,34.0,34.0
+2026-12-21,BLR-HYD,one_way,us,14,2027-01-07,17,Air India,0,,134.0
+2026-12-21,BLR-HYD,one_way,us,14,2027-01-07,17,Air India Express,8,57.0,57.0
+2026-12-21,BLR-HYD,one_way,us,14,2027-01-07,17,Air India Express + Air India,0,,139.0
+2026-12-21,BLR-HYD,one_way,us,14,2027-01-07,17,Alliance Air,1,54.0,54.0
+2026-12-21,BLR-HYD,one_way,us,14,2027-01-07,17,Emirates,0,,523.0
+2026-12-21,BLR-HYD,one_way,us,14,2027-01-07,17,IndiGo,10,55.0,55.0
+2026-12-21,BLR-HYD,one_way,us,14,2027-01-07,17,SriLankan,0,,563.0
+2026-12-21,BLR-HYD,one_way,us,14,2027-01-07,17,THAI,0,,432.0
+2026-12-21,BLR-HYD,one_way,us,45,2027-02-07,48,Air India Express,8,57.0,56.0
+2026-12-21,BLR-HYD,one_way,us,45,2027-02-07,48,Emirates,0,,390.0
+2026-12-21,BLR-HYD,one_way,us,45,2027-02-07,48,IndiGo,8,55.0,55.0
+2026-12-21,BLR-HYD,one_way,us,45,2027-02-07,48,Malaysia Airlines,0,,349.0
+2026-12-21,BLR-HYD,one_way,us,45,2027-02-07,48,THAI,0,,343.0
+2026-12-21,CGK-SIN,one_way,us,14,2027-01-07,17,Batik Air,7,73.0,73.0
+2026-12-21,CGK-SIN,one_way,us,14,2027-01-07,17,Citilink Indonesia,2,84.0,84.0
+2026-12-21,CGK-SIN,one_way,us,14,2027-01-07,17,Garuda Indonesia,6,109.0,109.0
+2026-12-21,CGK-SIN,one_way,us,14,2027-01-07,17,Garuda Indonesia + Singapore Airlines,0,,323.0
+2026-12-21,CGK-SIN,one_way,us,14,2027-01-07,17,Lion + Batik Air,0,,188.0
+2026-12-21,CGK-SIN,one_way,us,14,2027-01-07,17,Malaysia Airlines,0,,130.0
+2026-12-21,CGK-SIN,one_way,us,14,2027-01-07,17,"Pelita Air Service, Pt",1,77.0,77.0
+2026-12-21,CGK-SIN,one_way,us,14,2027-01-07,17,Scoot,4,76.0,76.0
+2026-12-21,CGK-SIN,one_way,us,14,2027-01-07,17,Singapore Airlines,9,149.0,149.0
+2026-12-21,CGK-SIN,one_way,us,14,2027-01-07,17,Super Air Jet + Batik Air,0,,220.0
+2026-12-21,CGK-SIN,one_way,us,14,2027-01-07,17,TransNusa,4,74.0,74.0
+2026-12-21,CGK-SIN,one_way,us,14,2027-01-07,17,XiamenAir,0,,453.0
+2026-12-21,CGK-SIN,one_way,us,45,2027-02-07,48,Air China,0,,578.0
+2026-12-21,CGK-SIN,one_way,us,45,2027-02-07,48,Batik Air,5,73.0,73.0
+2026-12-21,CGK-SIN,one_way,us,45,2027-02-07,48,Citilink Indonesia,2,73.0,73.0
+2026-12-21,CGK-SIN,one_way,us,45,2027-02-07,48,Garuda Indonesia,6,120.0,120.0
+2026-12-21,CGK-SIN,one_way,us,45,2027-02-07,48,Garuda Indonesia + Singapore Airlines,0,,350.0
+2026-12-21,CGK-SIN,one_way,us,45,2027-02-07,48,Lion + Batik Air,0,,264.0
+2026-12-21,CGK-SIN,one_way,us,45,2027-02-07,48,Malaysia Airlines,0,,130.0
+2026-12-21,CGK-SIN,one_way,us,45,2027-02-07,48,"Pelita Air Service, Pt",1,126.0,126.0
+2026-12-21,CGK-SIN,one_way,us,45,2027-02-07,48,Scoot,4,58.0,58.0
+2026-12-21,CGK-SIN,one_way,us,45,2027-02-07,48,Singapore Airlines,9,137.0,137.0
+2026-12-21,CGK-SIN,one_way,us,45,2027-02-07,48,Super Air Jet + Batik Air,0,,437.0
+2026-12-21,CGK-SIN,one_way,us,45,2027-02-07,48,Thai Lion Air,0,,266.0
+2026-12-21,CGK-SIN,one_way,us,45,2027-02-07,48,TransNusa,4,74.0,74.0
+2026-12-21,CGK-SIN,one_way,us,45,2027-02-07,48,Vietnam Airlines,0,,330.0
+2026-12-21,CGK-SIN,one_way,us,45,2027-02-07,48,XiamenAir,0,,407.0
+2026-12-21,CGH-SDU,one_way,us,14,2027-01-07,17,Azul,10,118.0,118.0
+2026-12-21,CGH-SDU,one_way,us,14,2027-01-07,17,Gol,23,212.0,212.0
+2026-12-21,CGH-SDU,one_way,us,14,2027-01-07,17,LATAM,21,119.0,119.0
+2026-12-21,CGH-SDU,one_way,us,45,2027-02-07,48,Azul,7,110.0,110.0
+2026-12-21,CGH-SDU,one_way,us,45,2027-02-07,48,Gol,19,104.0,104.0
+2026-12-21,CGH-SDU,one_way,us,45,2027-02-07,48,LATAM,10,104.0,104.0
+2026-12-21,AEP-COR,one_way,us,14,2027-01-07,17,Aerolineas Argentinas,8,49.0,49.0
+2026-12-21,AEP-COR,one_way,us,14,2027-01-07,17,JetSMART,2,32.0,32.0
+2026-12-21,AEP-COR,one_way,us,14,2027-01-07,17,LATAM,0,,896.0
+2026-12-21,AEP-COR,one_way,us,45,2027-02-07,48,Aerolineas Argentinas,8,76.0,76.0
+2026-12-21,AEP-COR,one_way,us,45,2027-02-07,48,JetSMART,4,49.0,49.0
+2026-12-21,AEP-COR,one_way,us,45,2027-02-07,48,LATAM,0,,896.0
+2026-12-21,BOG-CTG,one_way,us,14,2027-01-07,17,Avianca,13,135.0,134.0
+2026-12-21,BOG-CTG,one_way,us,14,2027-01-07,17,JetSMART,3,74.0,74.0
+2026-12-21,BOG-CTG,one_way,us,14,2027-01-07,17,LATAM,10,85.0,85.0
+2026-12-21,BOG-CTG,one_way,us,14,2027-01-07,17,Wingo,2,109.0,109.0
+2026-12-21,BOG-CTG,one_way,us,45,2027-02-07,48,Avianca,16,79.0,79.0
+2026-12-21,BOG-CTG,one_way,us,45,2027-02-07,48,JetSMART,2,54.0,54.0
+2026-12-21,BOG-CTG,one_way,us,45,2027-02-07,48,LATAM,9,41.0,41.0
+2026-12-21,BOG-CTG,one_way,us,45,2027-02-07,48,Wingo,5,52.0,52.0
+2026-12-21,SCL-CCP,one_way,us,14,2027-01-07,17,JetSMART,2,27.0,27.0
+2026-12-21,SCL-CCP,one_way,us,14,2027-01-07,17,LATAM,9,37.0,37.0
+2026-12-21,SCL-CCP,one_way,us,14,2027-01-07,17,Sky Airline,2,37.0,37.0
+2026-12-21,SCL-CCP,one_way,us,45,2027-02-07,48,JetSMART,2,27.0,27.0
+2026-12-21,SCL-CCP,one_way,us,45,2027-02-07,48,LATAM,8,37.0,37.0
+2026-12-21,SCL-CCP,one_way,us,45,2027-02-07,48,Sky Airline,2,37.0,37.0
