@@ -435,7 +435,8 @@ def collect(routes, days_ahead, max_searches, trip="one_way", gl="us", skip_if_d
             used[kid] = used.get(kid, 0) + 1
             done += 1
             try:
-                return search_flights(account[0], route["origin"], route["destination"],
+                # search_from can list several airports, e.g. "NBO,WIL" for both Nairobi airports
+                return search_flights(account[0], route.get("search_from") or route["origin"], route["destination"],
                                       departure, return_date, gl), None
             except RuntimeError as error:          # an error message from SerpApi
                 text = str(error).lower()
